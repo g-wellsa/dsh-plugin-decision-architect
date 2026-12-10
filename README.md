@@ -168,7 +168,7 @@ dsh plugin --profile web add ./dsh-plugin-decision-architect
 
 ## 验证状态
 
-已完成配置 JSON、关键路径和发布包内容的静态检查。真实 DSH／Claude Code 端到端加载以及模型行为评测仍需持续验证，不应将静态检查视为全部运行时兼容性证明。
+已完成配置 JSON、关键路径和发布包内容的静态检查，并在隔离的 DSH `0.2.2-rc.5` 环境中完成本地插件安装与 `--dump-config` 验证，确认 `decision-architect-skills` 能挂载本包的技能目录。Claude Code 端到端加载及模型行为评测仍需持续验证；安装验证不等同于决策质量证明。
 
 ## 架构与 UML
 

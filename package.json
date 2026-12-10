@@ -1,0 +1,42 @@
+{
+  "name": "dsh-plugin-decision-architect",
+  "version": "1.1.0",
+  "description": "DSH & Claude Code technical decision review plugin with comparable options, assumption checks, action plans, and stop-loss constraints",
+  "main": "src/index.ts",
+  "type": "module",
+  "files": [
+    "src/",
+    "skills/",
+    "commands/",
+    "docs/",
+    "cordis.patch.yml",
+    ".claude-plugin/plugin.json",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/g-wellsa/dsh-plugin-decision-architect.git"
+  },
+  "homepage": "https://github.com/g-wellsa/dsh-plugin-decision-architect#readme",
+  "bugs": {
+    "url": "https://github.com/g-wellsa/dsh-plugin-decision-architect/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "cordis",
+    "claude-plugin",
+    "decision-architect",
+    "decision-review",
+    "architecture-decision",
+    "agent-skills"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "*",
+    "@deepseek-ai/dsh-skill-filesystem": "*"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "skill_name": "decision-architect",
+  "version": "1.1.0",
+  "test_cases": [
+    {
+      "id": "neg_chat_01",
+      "category": "闲聊/情绪",
+      "prompt": "今天改了一天 Bug 好累，晚饭吃点啥好？",
+      "should_trigger": false,
+      "reason": "日常闲聊，禁止激活任何决策框架或原语。"
+    },
+    {
+      "id": "neg_cmd_02",
+      "category": "单步明确指令",
+      "prompt": "帮我写一个匹配中国大陆手机号的 Python 正则表达式。",
+      "should_trigger": false,
+      "reason": "单步工具指令，直接给代码即可。"
+    },
+    {
+      "id": "neg_code_03",
+      "category": "常规编程修Bug",
+      "prompt": "这段报错 KeyError: 'user_id' 帮我看看哪一行写错了。",
+      "should_trigger": false,
+      "reason": "常规单点报错排查，走标准编程模式，不加载决策专家。"
+    },
+    {
+      "id": "neg_office_04",
+      "category": "简单办公整理",
+      "prompt": "把下面这段会议录音文字整理成 3 条待办事项。",
+      "should_trigger": false,
+      "reason": "常规信息提取，不需要五维扫描与博弈推演。"
+    },
+    {
+      "id": "pos_arch_05",
+      "category": "技术架构抉择",
+      "prompt": "我们 6 人后端团队维护日活 5 万的单体 SaaS，最近模块互相耦合，总监想直接拆成 8 个微服务，我该支持还是反对？",
+      "should_trigger": true,
+      "expected_modes": [
+        "因果整合",
+        "辩证整合"
+      ],
+      "expected_primitives": [
+        "分",
+        "比",
+        "权"
+      ],
+      "must_include": [
+        "红队自检",
+        "止损线与底线约束",
+        "悬置观察项"
+      ]
+    },
+    {
+      "id": "pos_design_06",
+      "category": "产品两难取舍",
+      "prompt": "大客户要求首页加 12 个复杂统计字段，中小企业嫌太乱，研发拒绝维护两套前端代码，怎么设计方案？",
+      "should_trigger": true,
+      "expected_modes": [
+        "空间整合",
+        "辩证整合"
+      ],
+      "expected_primitives": [
+        "抽",
+        "权",
+        "分"
+      ],
+      "must_include": [
+        "权责边界",
+        "止损线与底线约束"
+      ]
+    },
+    {
+      "id": "pos_biz_07",
+      "category": "商业/职业重大博弈",
+      "prompt": "前同事有行业人脉但没技术，拉我投 50 万加全职合伙做 AI 垂直 SaaS，给我 25% 股份，我该怎么决定？",
+      "should_trigger": true,
+      "expected_lenses": [
+        "经",
+        "哲",
+        "史",
+        "军",
+        "政"
+      ],
+      "expected_primitives": [
+        "演",
+        "赌",
+        "悬",
+        "反"
+      ],
+      "must_include": [
+        "红队自检",
+        "止损线与底线约束",
+        "悬置观察项",
+        "禁止文言文"
+      ]
+    }
+  ]
+}

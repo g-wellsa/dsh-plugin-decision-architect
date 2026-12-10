@@ -1,0 +1,15 @@
+{
+  "name": "decision-architect",
+  "displayName": "Decision Architect (经政史哲军 × 14原语 × 8整合)",
+  "version": "1.1.0",
+  "description": "全栈战略与复杂决策专家插件，兼容 DSH (DeepSeek Harness) 与 Claude Code。仅在面临两难抉择、架构/产品重大取舍或商业博弈时激活。",
+  "keywords": [
+    "decision",
+    "strategy",
+    "architecture",
+    "dsh",
+    "claude"
+  ],
+  "skills": "./skills",
+  "commands": "./commands"
+}

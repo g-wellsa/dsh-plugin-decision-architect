@@ -1,0 +1,6 @@
+node_modules/
+.kimi-install/
+.dsh-test/
+*.tgz
+*.log
+.DS_Store

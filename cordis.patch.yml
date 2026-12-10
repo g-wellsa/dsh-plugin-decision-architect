@@ -1,0 +1,13 @@
+# Register this package's skills/ directory as an isolated skill root.
+# The provider name is unique to avoid colliding with DSH's default provider.
+# includeDefaultRoots is disabled because the default provider already scans
+# project and user skill roots. baseUrl follows the installed package location.
+
+- insert:
+    - id: decision-architect-skills
+      name: '@deepseek-ai/dsh-skill-filesystem'
+      config:
+        providerName: decision-architect
+        includeDefaultRoots: false
+        customSkillDirs:
+          - !!js "process.getBuiltinModule('node:url').fileURLToPath(new URL('skills/', baseUrl))"

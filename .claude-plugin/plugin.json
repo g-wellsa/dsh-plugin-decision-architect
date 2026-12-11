@@ -1,8 +1,14 @@
 {
   "name": "decision-architect",
-  "displayName": "Decision Architect (经政史哲军 × 14原语 × 8整合)",
+  "displayName": "Decision Architect｜技术决策评审",
   "version": "1.1.0",
-  "description": "全栈战略与复杂决策专家插件，兼容 DSH (DeepSeek Harness) 与 Claude Code。仅在面临两难抉择、架构/产品重大取舍或商业博弈时激活。",
+  "description": "面向架构演进、自研与采购、系统重构和产品取舍的决策评审插件。补齐关键前提，比较候选方案，压测隐含假设，并输出行动步骤与止损约束。",
+  "license": "MIT",
+  "homepage": "https://github.com/g-wellsa/dsh-plugin-decision-architect#readme",
+  "repository": "https://github.com/g-wellsa/dsh-plugin-decision-architect",
+  "author": {
+    "name": "g-wellsa"
+  },
   "keywords": [
     "decision",
     "strategy",

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 安全漏洞私下报告
+    url: https://github.com/g-wellsa/dsh-plugin-decision-architect/security/advisories/new
+    about: 请不要通过公开 Issue 披露漏洞或敏感细节
+  - name: 贡献指南
+    url: https://github.com/g-wellsa/dsh-plugin-decision-architect/blob/main/CONTRIBUTING.md
+    about: 开始修改前了解开发、验证和 Pull Request 要求

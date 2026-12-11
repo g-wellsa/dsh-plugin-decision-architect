@@ -21,6 +21,7 @@ const requiredFiles = [
   'CONTRIBUTING.md',
   'SECURITY.md',
   'CHANGELOG.md',
+  'docs/methodology.md',
   'cordis.patch.yml',
   'commands/decide.md',
   'skills/decision-architect/SKILL.md',
@@ -75,6 +76,11 @@ const markdownFiles = [
   '.github/pull_request_template.md',
   'docs/architecture-and-uml.md',
   'docs/launch-plan.md',
+  'docs/methodology.md',
+  'skills/decision-architect/references/01_primitives_guardrails.md',
+  'skills/decision-architect/references/02_integration_modes.md',
+  'skills/decision-architect/references/03_five_lenses_classics.md',
+  'skills/decision-architect/references/04_scene_examples.md',
 ]
 for (const file of markdownFiles) {
   const content = read(file)

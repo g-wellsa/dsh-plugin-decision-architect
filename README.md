@@ -38,6 +38,23 @@ Decision Architect 兼容 **DeepSeek Harness（DSH，含 DSH + Claude Provider�
 3. **止损线与底线约束**：不可突破的边界，以及必须停止或回退的触发条件。
 4. **需暂缓观察的悬置项**：等待什么信号、观察多久，以及不同信号对应的动作。
 
+## 方法来源与证据边界
+
+本项目不是凭空堆砌术语，也不把“方法有出处”当作“插件有效”的证明。主要借鉴关系如下：
+
+| 可核查的外部方法 | 本项目借鉴的内容 |
+| --- | --- |
+| [架构决策记录（ADR）](https://www.cognitect.com/blog/2011/11/15/documenting-architecture-decisions) | 保存背景、结论与后果，使决策可追溯；止损线等字段是本项目扩展 |
+| [PreMortem](https://hbr.org/2007/09/performing-a-project-premortem) 与[前瞻后见研究](https://doi.org/10.1002/bdm.3960020103) | 先假设失败，再生成失败路径和防御动作 |
+| [Discovery-Driven Planning](https://hbr.org/1995/07/discovery-driven-planning) | 显式记录假设，在里程碑验证证据，再调整投入；并非完整实现该方法 |
+| [Meadows 的系统杠杆点](https://www.donellameadows.org/wp-content/userfiles/Leverage_Points.pdf) | 检查反馈回路、时间延迟和干预点；并未建立校准过的系统模型 |
+| [Gentner 的结构映射](https://onlinelibrary.wiley.com/doi/abs/10.1207/s15516709cog0702_3) | 类比时映射关系结构，并标出不可迁移的边界 |
+| [英国国防部 Red Teaming Handbook](https://assets.publishing.service.gov.uk/media/61702155e90e07197867eb93/20210625-Red_Teaming_Handbook.pdf) | 挑战假设和寻找替代解释；模型自我反驳不等于独立红队 |
+
+**“经政史哲军”五维框架、8 种整合方式、14 个原语和四板块输出，是本项目自行整理的提示词工程结构，不是学界公认理论，也不是古籍原意的复原。** 相关数量和流程默认值用于控制输出，不是科学最优参数。完整的文献、改造关系和限制见[方法来源、改造关系与证据边界](docs/methodology.md)。
+
+当前验证覆盖安装、配置挂载、静态检查与 CI；静态评测样例不是效果实验。**目前没有对照研究证明本插件能提高决策正确率、项目成功率或收益。** 外部方法的研究结果也不能自动转移到大模型插件上。
+
 ## 快速开始
 
 ### 在 DSH 中安装
